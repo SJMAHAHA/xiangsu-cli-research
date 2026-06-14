@@ -1,5 +1,7 @@
 # xiangsu-cli-research
 
+[English](README.md) | [简体中文](README_CN.md)
+
 An independent, unofficial research CLI for inspecting and cautiously modifying
 project files created by Xiangsu (像塑).
 
