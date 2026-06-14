@@ -8,6 +8,58 @@ user. It does not bundle Xiangsu, official projects, proprietary assets,
 generated application code, credentials, runtime bridge plugins, or internal
 SDK discovery tools.
 
+## Research Goal
+
+The long-term goal is to explore whether AI agents and other automation tools
+can turn a natural-language prompt into a batch of editable Douyin effect
+projects.
+
+For example, an automation workflow could receive a prompt describing a face
+effect, identify the required components and parameters, create or modify the
+corresponding visual graph, validate the project, and prepare multiple variants
+for human review. The intended role of automation is to accelerate repetitive
+authoring work while keeping creators responsible for final inspection,
+testing, rights clearance, and publication.
+
+This repository is an early interoperability study rather than a complete
+prompt-to-effect production system.
+
+## Research Results
+
+The research produced a usable offline toolkit and clarified where reliable
+automation is currently possible.
+
+### Working Or Substantially Working
+
+- Discovering, inspecting, validating, backing up, and comparing project files.
+- Reading visual-graph nodes, ports, edges, variables, and component properties.
+- Applying narrowly scoped graph and property changes with backup and dry-run
+  safeguards.
+- Modifying many existing face-effect parameters, including makeup, face
+  shaping, beauty, and related component settings.
+- Building repeatable checks for whether a project-file mutation was preserved.
+
+Existing face effects can therefore be inspected and modified with reasonable
+reliability, although every result still requires editor and device testing.
+
+### Not Yet Successful
+
+- Reliably generating a complete interactive mini-game from a prompt.
+- Reproducing complex visual-programming behavior across editor preview and
+  mobile runtime.
+- Fully automating gameplay state, physics, scoring, repeated attempts, and
+  settlement behavior without manual correction.
+
+An experimental football mini-game reached the project-file and graph-editing
+stage, but its runtime behavior remained inconsistent. It is treated as an
+unsuccessful prototype and a source of engineering lessons, not as a supported
+feature.
+
+Overall, the study suggests that parameter-oriented face effects are a
+practical near-term automation target. Complex interactive effects require
+deeper behavioral verification and more reliable authoring interfaces before
+prompt-driven batch production can be considered dependable.
+
 ## Scope
 
 - Inspect, validate, back up, and compare user-owned project directories.
