@@ -121,6 +121,5 @@ The repository intentionally excludes:
 
 ## License
 
-Apache License 2.0. No application or approval is required to use this license:
-copyright exists automatically, and the license text states the permissions
-granted by contributors.
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE) and
+[NOTICE](NOTICE) for details.
